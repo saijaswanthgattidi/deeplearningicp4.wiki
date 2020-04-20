@@ -17,15 +17,33 @@ In class programming:
 
 Follow the instruction below and then report how the performance changed.(apply all at once)
 Did the performance change?
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question1/1.png)
 
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question1/2.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question1/3.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question1/4.png)
         
 
 Change the previous model into Keras API model.
  
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question2/1.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question2/2.png)
 
 predict the first 4 image of the test data. Then, print the actual label for those 4 images (label means the probability associated with them) to check if the model predicted correctly or not
-  
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question3/1.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question3/2.png)
 
 4.Build your own datasetby collecting images from the internetfor example: -Transportation images (Airplanes, Trains, Cars, ..) -Animals (Cats, Dogs, ..) -Creating Client application: create a webapplication interface for your model using Java script or use Flask library to upload images from your computer and pass them to your model for prediction. oTrain your model and save your model weights. oFor predictions load your model weights and do model prediction only. oShow your model class prediction in your application.
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question1/1.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question1/1.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question1/1.png)
 
              
