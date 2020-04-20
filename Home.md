@@ -40,10 +40,32 @@ predict the first 4 image of the test data. Then, print the actual label for tho
 
 4.Build your own datasetby collecting images from the internetfor example: -Transportation images (Airplanes, Trains, Cars, ..) -Animals (Cats, Dogs, ..) -Creating Client application: create a webapplication interface for your model using Java script or use Flask library to upload images from your computer and pass them to your model for prediction. oTrain your model and save your model weights. oFor predictions load your model weights and do model prediction only. oShow your model class prediction in your application.
 
-![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question1/1.png)
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/1.png)
 
-![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question1/1.png)
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/2.png)
 
-![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question1/1.png)
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/3.png)
 
-             
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/4.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/5.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/6.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/7.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/8.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/9.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/10.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/11.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/12.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/13.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/14.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/output.png)
