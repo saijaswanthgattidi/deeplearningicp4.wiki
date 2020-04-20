@@ -72,4 +72,18 @@ predict the first 4 image of the test data. Then, print the actual label for tho
 
 ![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/14.png)
 
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/15.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/16.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/17.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/18.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/19.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/20.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/21.png)
+
 ![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/question4/output.png)
