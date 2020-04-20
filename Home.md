@@ -2,7 +2,7 @@ PYTHON DEEP LEARNING ICP – 4
 
 Sai Jaswanth Gattidi
 
-Class ID:12
+Class ID:7
 
 Lesson Overview: In this lesson, we are going to discuss Imageclassification with CNN.
 
