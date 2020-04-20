@@ -4,16 +4,20 @@ Sai Jaswanth Gattidi
 
 Class ID:7
 
-Lesson Overview: In this lesson, we are going to discuss Imageclassification with CNN.
+Initially to load the data
 
-Training the model
-Evaluating the model
-Programming elements:
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/initial/1.png)
 
-About CNN
-Hyperparameters of CNN
-Imageclassification with CNN
-In class programming:
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/initial/2.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/initial/3.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/initial/4.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/initial/5.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp4/blob/master/icp4/screenshots/initial/6.png)
+
 
 Follow the instruction below and then report how the performance changed.(apply all at once)
 Did the performance change?
